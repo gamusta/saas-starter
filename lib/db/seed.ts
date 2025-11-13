@@ -14,7 +14,7 @@ async function createStripeProducts() {
   await stripe.prices.create({
     product: baseProduct.id,
     unit_amount: 800, // $8 in cents
-    currency: 'usd',
+    currency: 'eur',
     recurring: {
       interval: 'month',
       trial_period_days: 7,
@@ -29,7 +29,7 @@ async function createStripeProducts() {
   await stripe.prices.create({
     product: plusProduct.id,
     unit_amount: 1200, // $12 in cents
-    currency: 'usd',
+    currency: 'eur',
     recurring: {
       interval: 'month',
       trial_period_days: 7,
